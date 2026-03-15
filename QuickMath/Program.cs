@@ -126,7 +126,8 @@
             try
             {
                 Console.ForegroundColor = ConsoleColor.Cyan;
-                Console.WriteLine("Scientific Operations: sqrt, sin, cos, tan");
+                // Updated to include logarithm operations
+                Console.WriteLine("Scientific Operations: sqrt, sin, cos, tan, log10, ln");
                 Console.ResetColor();
 
                 Console.ForegroundColor = ConsoleColor.Yellow;

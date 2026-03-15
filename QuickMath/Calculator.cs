@@ -6,7 +6,6 @@
         public double Add(double a, double b) => a + b;
         public double Subtract(double a, double b) => a - b;
         public double Multiply(double a, double b) => a * b;
-
         public double Divide(double a, double b)
         {
             if (b == 0)
@@ -49,10 +48,33 @@
             return Math.Tan(angle * Math.PI / 180);
         }
 
+        /// <summary>
+        /// Calculates the base-10 logarithm of a number.
+        /// </summary>
+        /// <param name="num">The number to calculate log10 for (must be positive).</param>
+        /// <returns>The base-10 logarithm of the number.</returns>
+        public double Log10(double num)
+        {
+            if (num <= 0)
+                throw new ArgumentException("Cannot calculate logarithm of zero or a negative number!");
+            return Math.Log10(num);
+        }
+
+        /// <summary>
+        /// Calculates the natural logarithm (base e) of a number.
+        /// </summary>
+        /// <param name="num">The number to calculate ln for (must be positive).</param>
+        /// <returns>The natural logarithm of the number.</returns>
+        public double NaturalLog(double num)
+        {
+            if (num <= 0)
+                throw new ArgumentException("Cannot calculate logarithm of zero or a negative number!");
+            return Math.Log(num);
+        }
+
         public string Calculate(string operation, double num1, double num2)
         {
             double result = 0;
-
             switch (operation.ToLower())
             {
                 case "add":
@@ -82,14 +104,12 @@
                 default:
                     return "Invalid operation!";
             }
-
             return $"{num1} {operation} {num2} = {result}";
         }
 
         public string CalculateSingle(string operation, double num)
         {
             double result = 0;
-
             switch (operation.ToLower())
             {
                 case "sqrt":
@@ -104,6 +124,13 @@
                 case "tan":
                     result = Tangent(num);
                     return $"tan({num}°) = {result:F4}";
+                case "log10":
+                case "log":
+                    result = Log10(num);
+                    return $"log₁₀({num}) = {result:F4}";
+                case "ln":
+                    result = NaturalLog(num);
+                    return $"ln({num}) = {result:F4}";
                 default:
                     return "Invalid operation!";
             }
