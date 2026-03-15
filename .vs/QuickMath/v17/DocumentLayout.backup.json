@@ -5,6 +5,22 @@
     {
       "AbsoluteMoniker": "D:0:0:{0E61FCCF-06E1-48FE-AB2D-439580E8C660}|QuickMath\\QuickMath.csproj|d:\\opensourceprojects\\quickmath\\quickmath\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{0E61FCCF-06E1-48FE-AB2D-439580E8C660}|QuickMath\\QuickMath.csproj|solutionrelative:quickmath\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E61FCCF-06E1-48FE-AB2D-439580E8C660}|QuickMath\\QuickMath.csproj|d:\\opensourceprojects\\quickmath\\quickmath\\calculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E61FCCF-06E1-48FE-AB2D-439580E8C660}|QuickMath\\QuickMath.csproj|solutionrelative:quickmath\\calculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E61FCCF-06E1-48FE-AB2D-439580E8C660}|QuickMath\\QuickMath.csproj|d:\\opensourceprojects\\quickmath\\quickmath\\contributing.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{0E61FCCF-06E1-48FE-AB2D-439580E8C660}|QuickMath\\QuickMath.csproj|solutionrelative:quickmath\\contributing.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E61FCCF-06E1-48FE-AB2D-439580E8C660}|QuickMath\\QuickMath.csproj|d:\\opensourceprojects\\quickmath\\quickmath\\historymanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E61FCCF-06E1-48FE-AB2D-439580E8C660}|QuickMath\\QuickMath.csproj|solutionrelative:quickmath\\historymanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E61FCCF-06E1-48FE-AB2D-439580E8C660}|QuickMath\\QuickMath.csproj|d:\\opensourceprojects\\quickmath\\quickmath\\statistics.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E61FCCF-06E1-48FE-AB2D-439580E8C660}|QuickMath\\QuickMath.csproj|solutionrelative:quickmath\\statistics.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -14,8 +30,60 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 4,
           "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Calculator.cs",
+              "DocumentMoniker": "D:\\OpenSourceProjects\\QuickMath\\QuickMath\\Calculator.cs",
+              "RelativeDocumentMoniker": "QuickMath\\Calculator.cs",
+              "ToolTip": "D:\\OpenSourceProjects\\QuickMath\\QuickMath\\Calculator.cs",
+              "RelativeToolTip": "QuickMath\\Calculator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAIoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T14:19:50.615Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "HistoryManager.cs",
+              "DocumentMoniker": "D:\\OpenSourceProjects\\QuickMath\\QuickMath\\HistoryManager.cs",
+              "RelativeDocumentMoniker": "QuickMath\\HistoryManager.cs",
+              "ToolTip": "D:\\OpenSourceProjects\\QuickMath\\QuickMath\\HistoryManager.cs",
+              "RelativeToolTip": "QuickMath\\HistoryManager.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAAADwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T14:19:27.457Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Statistics.cs",
+              "DocumentMoniker": "D:\\OpenSourceProjects\\QuickMath\\QuickMath\\Statistics.cs",
+              "RelativeDocumentMoniker": "QuickMath\\Statistics.cs",
+              "ToolTip": "D:\\OpenSourceProjects\\QuickMath\\QuickMath\\Statistics.cs",
+              "RelativeToolTip": "QuickMath\\Statistics.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T14:03:44.028Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CONTRIBUTING.md",
+              "DocumentMoniker": "D:\\OpenSourceProjects\\QuickMath\\QuickMath\\CONTRIBUTING.md",
+              "RelativeDocumentMoniker": "QuickMath\\CONTRIBUTING.md",
+              "ToolTip": "D:\\OpenSourceProjects\\QuickMath\\QuickMath\\CONTRIBUTING.md",
+              "RelativeToolTip": "QuickMath\\CONTRIBUTING.md",
+              "ViewState": "AgIAABgAAAAAAAAAAAAUwCoAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2026-02-10T16:05:09.59Z",
+              "EditorCaption": ""
+            },
             {
               "$type": "Document",
               "DocumentIndex": 0,
@@ -24,7 +92,7 @@
               "RelativeDocumentMoniker": "QuickMath\\Program.cs",
               "ToolTip": "D:\\OpenSourceProjects\\QuickMath\\QuickMath\\Program.cs",
               "RelativeToolTip": "QuickMath\\Program.cs",
-              "ViewState": "AgIAANAAAAAAAAAAAAAwwAMAAAAFAAAAAAAAAA==",
+              "ViewState": "AgIAAMQAAAAAAAAAAAAAwNcAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-02-10T15:27:40.032Z",
               "EditorCaption": ""
